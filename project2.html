@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+  *{
+    margin: 0;
+    
+  }
+    .site-header {
+  display: flex;
+ 
+  justify-content: space-between;
+  padding: 20px 40px;
+  background-color: #fff;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: #1e3932;
+  font-weight: 600;
+}
+
+.header-actions a {
+  margin-left: 20px;
+  text-decoration: none;
+  border: 1px solid #000;
+  border-radius: 20px;
+  padding:20px 16px;
+  color: #000;
+  font-weight: 500;
+}
+
+.join-now {
+  background-color: #000;
+  color: #fff;
+}
+.promo-banner {
+  display: flex;
+  background-color: #d4b290; 
+  color: #fff;
+  margin: 0;
+  align-items: center;
+}
+
+.promo-image img {
+ width:60% ;
+ height: 50%;
+ display: flex;
+
+  
+}
+
+.promo-text {
+  margin-left: 40px;
+  max-width: 400px;
+}
+
+.promo-text h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.promo-text p {
+  font-size: 1rem;
+  margin: 20px 0;
+  color: #fff;
+}
+
+.cta-btn {
+  background-color: #1e3932;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+
+</style>
+<body>
+    <header class="site-header">
+  <div class="logo">
+    <img src="starbucks-logo.svg" alt="Starbucks">
+
+  <nav class="main-nav">
+    <ul>
+      <li><a href="#">Menu</a></li>
+      <li><a href="#">Rewards</a></li>
+      <li><a href="#">Gift Cards</a></li>
+    </ul>
+  </nav>
+ </div>
+  <div class="header-actions">
+    <a href="#" class="find-store">Find a store</a>
+    <a href="#" class="sign-in">Sign in</a>
+    <a href="#" class="join-now">Join now</a>
+  </div>
+</header>
+
+<section class="promo-banner">
+  <div class="promo-image">
+    <img src="protein.webp" alt="Iced Coffee">
+  </div>
+  <div class="promo-text">
+    <h1>Protein just dropped</h1>
+    <p>Your drink is getting a major upgrade. Level up with protein cold foam...</p>
+    <a href="#" class="cta-btn">Start an order</a>
+  </div>
+</section>
+
+</body>
+</html>
